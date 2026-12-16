@@ -56,6 +56,16 @@ const Projects = () => {
                 ))}
               </ul>
               <p className="mt-6 font-mono text-[11px] text-muted">{work.stack.join(' / ')}</p>
+              {work.link && (
+                <a
+                  href={work.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-u mt-3 self-start text-sm"
+                >
+                  Visit live site ↗
+                </a>
+              )}
             </article>
           </Reveal>
         ))}

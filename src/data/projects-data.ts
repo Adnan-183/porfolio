@@ -282,6 +282,7 @@ export const backendWork: BackendWork[] = [
       'BullMQ background jobs, Jest test suite and CI on every pull request',
     ],
     stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Redis / BullMQ', 'Razorpay', 'Shiprocket', 'AWS S3'],
+    link: 'https://www.archanaprints.com/',
   },
   {
     id: 'eca-partners',
@@ -307,6 +308,7 @@ export const backendWork: BackendWork[] = [
       'Delivered Jira tickets across the storefront and admin: variant attributes, cart, filters and uploads',
     ],
     stack: ['.NET 8', 'EF Core', 'PostgreSQL', 'Next.js', 'Jira'],
+    link: 'https://www.namkeenfactory.com/',
   },
   {
     id: 'multi-tenant-store',

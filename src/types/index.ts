@@ -31,6 +31,8 @@ export interface BackendWork {
   description: string;
   highlights: string[];
   stack: string[];
+  /** Live site for the project, if public. */
+  link?: string;
 }
 
 export interface Service {
