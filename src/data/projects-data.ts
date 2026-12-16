@@ -201,10 +201,11 @@ export const projectData: Project[] = [
     id: 'rentpe',
     title: 'RentPe',
     description:
-      'Property rental platform connecting landlords and tenants with search filters, virtual tours and secure payments.',
+      'Peer-to-peer rental marketplace (Geekybugs): users list items, send and accept rental requests, confirm drop-off, chat, leave reviews and report damage.',
     domain: 'Commerce & Services',
-    tech: ['Flutter', 'Bloc'],
+    tech: ['Flutter', 'Bloc', 'REST APIs', 'AWS S3 pre-signed uploads', 'Chat'],
     thumbnail: '/png/rentpe.png',
+    features: ['Rent in / rent out', 'Drop-off confirmation', 'Chat with pagination', 'Damage reports'],
     status: 'In Development',
     links: {},
   },
