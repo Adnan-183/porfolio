@@ -10,18 +10,18 @@ export const yearsOfExperience = Math.floor(
 export const profile = {
   name: 'Muhammad Adnan',
   shortName: 'Adnan',
-  role: 'Senior Full Stack Developer',
+  role: 'Backend Developer (Node.js)',
   location: 'Lahore, Pakistan',
   photo: '/images/mypic.jpeg',
   // Keep this path stable so previously shared links serve the latest resume.
   resume: '/pdf/Adnan Moeen.pdf',
-  resumeFileName: 'Muhammad Adnan - Full Stack Developer.pdf',
+  resumeFileName: 'Muhammad Adnan - Backend Developer Node.js.pdf',
   email: 'adnanmoeen183@gmail.com',
   phone: '+92 305 4433058',
   whatsapp: 'https://wa.me/923054433058',
   linkedin: 'https://www.linkedin.com/in/adnan-mobdev/',
   github: 'https://github.com/adnan-geekybugs',
-  summary: `For the last ${yearsOfExperience}+ years I've been writing NestJS and PostgreSQL services on AWS, Flutter apps for Android and iOS, and the React screens that sit on top. Most of it is for logistics and tracking companies: live maps, load bidding, payments, and the APIs that hold it together.`,
+  summary: `Backend developer with ${yearsOfExperience}+ years of experience. I build Node.js and NestJS services on PostgreSQL and Prisma: REST APIs, auth and permissions, payment and shipping webhooks, background jobs and third-party integrations. Before moving to backend I shipped Flutter apps for logistics and tracking companies, so I know how the apps calling my APIs behave.`,
   timeZone: 'Asia/Karachi',
   languages: ['English', 'Urdu', 'Punjabi', 'Arabic'],
   stores: ['App Store', 'Google Play', 'Huawei AppGallery'],
@@ -72,17 +72,17 @@ export const services: Service[] = [
 export const experience: Experience[] = [
   {
     company: 'Geekybugs',
-    role: 'Senior Full Stack Developer',
+    role: 'Senior Full Stack Developer (Backend focus)',
     start: 'Jul 2024',
     end: 'Present',
     summary:
-      'Build and run backend systems and mobile apps end to end with NestJS, Node.js, TypeScript, PostgreSQL, Prisma and Flutter.',
+      'Build backend services for client products with Node.js, NestJS, TypeScript, PostgreSQL and Prisma, owning features from database schema to API endpoint.',
     highlights: [
-      'Design REST APIs, database schemas and auth: JWT and sessions, RBAC, permissions and secure API workflows.',
-      'Integrate Razorpay, Stripe, Shiprocket, Firebase, Google Maps and Traccar, including webhook-based payment and order processing.',
-      'Build reliable services with PostgreSQL, Prisma, Redis, background and cron jobs, and API optimisation.',
-      'Deploy and operate staging and production on AWS: RDS, S3, CloudFront, ECS/Fargate and Elastic Beanstalk.',
-      'Ship cross-platform Flutter apps with Bloc/GetX, real-time tracking, maps, push notifications and reusable UI.',
+      'Archana Prints: Razorpay and Shiprocket webhooks, guest and abandoned checkout, RBAC for admin routes, BullMQ jobs, Jest tests and CI.',
+      'ECA Partners: Loxo ATS integration, webhook processing, scheduled sync into PostgreSQL and duplicate-safe notification workflows.',
+      'Namkeen Factory: backend merge and migration fixes on .NET 8, plus Jira tickets across the Next.js storefront and admin.',
+      'Redis/BullMQ, cron jobs and AWS (S3, RDS, CloudFront, ECS/Fargate, Elastic Beanstalk) across staging and production.',
+      'Also maintain Flutter apps with real-time tracking, maps and push notifications.',
     ],
   },
   {

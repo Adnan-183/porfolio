@@ -28,11 +28,11 @@ const Projects = () => {
           The <em className="text-accent">server</em> side and the <em className="text-accent">app</em> side.
         </>
       }
-      intro="Backend systems I build and run at Geekybugs, then the mobile apps I've shipped. Most of it is logistics, ride-hailing and tracking: live maps, bidding, payments and the APIs behind them."
+      intro="Backend systems I build for clients at Geekybugs and for my own product, then the mobile apps I've shipped. Most of it is logistics, ride-hailing and tracking: live maps, bidding, payments and the APIs behind them."
     >
       <Reveal className="mb-4 flex items-baseline justify-between gap-4">
         <h3 className="font-serif text-3xl">Backend &amp; APIs</h3>
-        <p className="label">At Geekybugs</p>
+        <p className="label">Client &amp; own projects</p>
       </Reveal>
       <div className="grid border-b border-line sm:grid-cols-2">
         {backendWork.map((work, i) => (

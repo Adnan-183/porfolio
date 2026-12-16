@@ -270,40 +270,55 @@ export const publishedCount = projectData.filter((p) => p.status === 'Published'
 // Backend work at Geekybugs, described from the resume. Client names are left out.
 export const backendWork: BackendWork[] = [
   {
-    id: 'payments-orders',
-    title: 'Payments & order processing',
+    id: 'archana-prints',
+    title: 'Archana Prints',
     description:
-      'Payment and order flows where the payment provider confirms by webhook and the order is handed on for shipping.',
+      'Backend for a custom-print e-commerce store: customers design products from templates and their own photos, pay online and get orders shipped.',
     highlights: [
-      'Razorpay and Stripe payments verified through webhooks',
-      'Orders pushed to Shiprocket for fulfilment',
-      'Background and cron jobs backed by Redis',
+      'Razorpay payments with webhooks for successful and failed payments and coupon usage',
+      'Guest checkout, abandoned-checkout flow, cart add-ons, coupons and category offers',
+      'Shiprocket shipments and status webhooks, invoices with HSN codes',
+      'Role-based access control for admin routes, admin invites and permissions',
+      'BullMQ background jobs, Jest test suite and CI on every pull request',
     ],
-    stack: ['NestJS', 'PostgreSQL', 'Prisma', 'Redis', 'Razorpay', 'Stripe', 'Shiprocket'],
+    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Redis / BullMQ', 'Razorpay', 'Shiprocket', 'AWS S3'],
   },
   {
-    id: 'auth-access',
-    title: 'Auth, roles & permissions',
+    id: 'eca-partners',
+    title: 'ECA Partners',
     description:
-      'Authentication and access control for the APIs behind the apps.',
+      'Backend for a recruiting dashboard that pulls jobs and candidates from the Loxo applicant tracking system.',
     highlights: [
-      'JWT access and refresh tokens, plus session management',
-      'Role-based access control with fine-grained permissions',
-      'Rate limiting and secure API workflows',
+      'Loxo API integration with search, filtering, sorting and pagination',
+      'Webhook processing for job events and scheduled sync into PostgreSQL',
+      'Notification workflows with email templates and safeguards against processing the same event twice',
+      'Dashboard APIs for jobs, candidates and metrics, showing real data instead of placeholders',
     ],
-    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'JWT'],
+    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Loxo API'],
   },
   {
-    id: 'tracking-api',
-    title: 'Live tracking & maps API',
+    id: 'namkeen-factory',
+    title: 'Namkeen Factory',
     description:
-      'The server side of the GPS and fleet apps: device data from Traccar and Google Maps, served to the Flutter apps.',
+      'Snack e-commerce store with a Next.js storefront and admin panel on a .NET backend.',
     highlights: [
-      'Traccar API integration for GPS devices',
-      'Google Maps services for locations and routes',
-      'Firebase push notifications for alerts and updates',
+      'Resolved a large backend merge (coupon eligibility, user blocking) and made migrations safe to re-run',
+      'Kept all checkout checks passing after the merge',
+      'Delivered Jira tickets across the storefront and admin: variant attributes, cart, filters and uploads',
     ],
-    stack: ['Node.js', 'NestJS', 'Traccar', 'Google Maps', 'Firebase / FCM'],
+    stack: ['.NET 8', 'EF Core', 'PostgreSQL', 'Next.js', 'Jira'],
+  },
+  {
+    id: 'multi-tenant-store',
+    title: 'Multi-tenant e-commerce platform',
+    description:
+      'My own product for small sellers, in development. I designed and directed the architecture.',
+    highlights: [
+      'Store-scoped products, categories, variants and media',
+      'Access control that checks store ownership on every write',
+      'Inventory movement ledger and a Next.js admin foundation',
+    ],
+    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'Prisma', 'Next.js'],
   },
   {
     id: 'aws-infra',
@@ -316,5 +331,17 @@ export const backendWork: BackendWork[] = [
       'API and query optimisation, production troubleshooting',
     ],
     stack: ['AWS', 'ECS / Fargate', 'Elastic Beanstalk', 'RDS', 'S3', 'CloudFront', 'Docker'],
+  },
+  {
+    id: 'tracking-api',
+    title: 'Live tracking & maps API',
+    description:
+      'The server side of the GPS and fleet apps: device data from Traccar and Google Maps, served to the Flutter apps.',
+    highlights: [
+      'Traccar API integration for GPS devices',
+      'Google Maps services for locations and routes',
+      'Firebase push notifications for alerts and updates',
+    ],
+    stack: ['Node.js', 'NestJS', 'Traccar', 'Google Maps', 'Firebase / FCM'],
   },
 ];
