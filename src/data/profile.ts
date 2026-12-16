@@ -19,7 +19,7 @@ export const profile = {
   email: 'adnanmoeen183@gmail.com',
   phone: '+92 305 4433058',
   whatsapp: 'https://wa.me/923054433058',
-  linkedin: 'https://www.linkedin.com/in/adnan-mobdev/',
+  linkedin: 'https://www.linkedin.com/in/adnan-backend-dev/',
   github: 'https://github.com/adnan-geekybugs',
   summary: `Backend developer with ${yearsOfExperience}+ years of experience. I build Node.js and NestJS services on PostgreSQL and Prisma: REST APIs, auth and permissions, payment and shipping webhooks, background jobs and third-party integrations. Before moving to backend I shipped Flutter apps for logistics and tracking companies, so I know how the apps calling my APIs behave.`,
   timeZone: 'Asia/Karachi',

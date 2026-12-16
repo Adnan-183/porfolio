@@ -5,7 +5,7 @@ import Section from './ui/Section';
 
 const channels = [
   { label: 'WhatsApp', value: profile.phone, href: profile.whatsapp },
-  { label: 'LinkedIn', value: 'in/adnan-mobdev', href: profile.linkedin },
+  { label: 'LinkedIn', value: 'in/adnan-backend-dev', href: profile.linkedin },
   { label: 'GitHub', value: profile.github.replace('https://github.com/', ''), href: profile.github },
 ];
 
